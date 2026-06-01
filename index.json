@@ -1,0 +1,173 @@
+[
+  {
+    "id": "source-anime-uk",
+    "label": "Аніме (UA)",
+    "language": "uk",
+    "version": 1,
+    "minAppVersion": 1,
+    "parserClass": "com.kanata.mod.anime.uk.ModEntry",
+    "apkUrl": "https://github.com/AbaturSrc/kanata-extentions/releases/download/mods-dev/source-anime-uk__com.kanata.mod.anime.uk.ModEntry.apk",
+    "description": "Українські аніме-джерела: Mikai, AniTube, AniStar, AnimeGO, UAKino."
+  },
+  {
+    "id": "source-anime-ru",
+    "label": "Аниме (RU)",
+    "language": "ru",
+    "version": 1,
+    "minAppVersion": 1,
+    "parserClass": "com.kanata.mod.anime.ru.ModEntry",
+    "apkUrl": "https://github.com/AbaturSrc/kanata-extentions/releases/download/mods-dev/source-anime-ru__com.kanata.mod.anime.ru.ModEntry.apk",
+    "description": "Русскоязычные аниме-источники: AniLibria, YummyAnime, AnimeVost."
+  },
+  {
+    "id": "source-anime-en",
+    "label": "Anime (EN)",
+    "language": "en",
+    "version": 1,
+    "minAppVersion": 1,
+    "parserClass": "com.kanata.mod.anime.en.ModEntry",
+    "apkUrl": "https://github.com/AbaturSrc/kanata-extentions/releases/download/mods-dev/source-anime-en__com.kanata.mod.anime.en.ModEntry.apk",
+    "description": "English anime sources: KayoAnime, KissKH, Aniwave."
+  },
+  {
+    "id": "source-anime-adult",
+    "label": "Adult Anime (EN)",
+    "language": "en",
+    "isAdultOnly": true,
+    "version": 1,
+    "minAppVersion": 1,
+    "parserClass": "com.kanata.mod.anime.adult.ModEntry",
+    "apkUrl": "https://github.com/AbaturSrc/kanata-extentions/releases/download/mods-dev/source-anime-adult__com.kanata.mod.anime.adult.ModEntry.apk",
+    "description": "Adult anime sources: Hentasis, Hentaiz, Hanime, HentaiHub. 18+ only."
+  },
+  {
+    "id": "source-universal",
+    "label": "Universal",
+    "language": "*",
+    "version": 1,
+    "minAppVersion": 1,
+    "parserClass": "com.kanata.mod.universal.ModEntry",
+    "apkUrl": "https://github.com/AbaturSrc/kanata-extentions/releases/download/mods-dev/source-universal__com.kanata.mod.universal.ModEntry.apk",
+    "description": "Universal sources: Archive.org and YouTube playlists."
+  },
+  {
+    "id": "info-hikka",
+    "label": "Hikka",
+    "language": "uk",
+    "version": 1,
+    "minAppVersion": 1,
+    "parserClass": "com.kanata.mod.hikka.ModEntry",
+    "apkUrl": "https://github.com/AbaturSrc/kanata-extentions/releases/download/mods-dev/info-hikka__com.kanata.mod.hikka.ModEntry.apk",
+    "description": "Enriches anime details with Ukrainian synopsis, Hikka score, and Ukrainian genre names."
+  },
+  {
+    "id": "info-shikimori",
+    "label": "Shikimori",
+    "language": "ru",
+    "version": 1,
+    "minAppVersion": 1,
+    "parserClass": "com.kanata.mod.shikimori.ModEntry",
+    "apkUrl": "https://github.com/AbaturSrc/kanata-extentions/releases/download/mods-dev/info-shikimori__com.kanata.mod.shikimori.ModEntry.apk",
+    "description": "Enriches anime details with Russian synopsis, Shikimori score, and studio info."
+  },
+  {
+    "id": "feature-downloads",
+    "label": "Downloads & Web Player",
+    "language": "*",
+    "version": 1,
+    "minAppVersion": 1,
+    "parserClass": "com.kanata.mod.downloads.ModEntry",
+    "apkUrl": "https://github.com/AbaturSrc/kanata-extentions/releases/download/mods-dev/feature-downloads__com.kanata.mod.downloads.ModEntry.apk",
+    "description": "Unlocks episode downloads and the built-in web player."
+  },
+  {
+    "id": "feature-manga",
+    "label": "Manga Mode",
+    "language": "*",
+    "version": 1,
+    "minAppVersion": 1,
+    "parserClass": "com.kanata.mod.manga.ModEntry",
+    "apkUrl": "https://github.com/AbaturSrc/kanata-extentions/releases/download/mods-dev/feature-manga__com.kanata.mod.manga.ModEntry.apk",
+    "description": "Unlocks manga mode — browse manga instead of anime from AniList."
+  },
+  {
+    "id": "source-manga-ru",
+    "label": "Манга (RU)",
+    "language": "ru",
+    "version": 1,
+    "minAppVersion": 1,
+    "parserClass": "com.kanata.mod.manga.ru.ModEntry",
+    "apkUrl": "https://github.com/AbaturSrc/kanata-extentions/releases/download/mods-dev/source-manga-ru__com.kanata.mod.manga.ru.ModEntry.apk",
+    "description": "Русскоязычные манга-источники: ReManga, Com-X, Desu, WaManga, MangaWtf."
+  },
+  {
+    "id": "source-manga-uk",
+    "label": "Манга (UK)",
+    "language": "uk",
+    "version": 1,
+    "minAppVersion": 1,
+    "parserClass": "com.kanata.mod.manga.uk.ModEntry",
+    "apkUrl": "https://github.com/AbaturSrc/kanata-extentions/releases/download/mods-dev/source-manga-uk__com.kanata.mod.manga.uk.ModEntry.apk",
+    "description": "Українські манга-джерела: MANGA/in/UA, HentaiUkr, HoneyManga."
+  },
+  {
+    "id": "source-manga-en",
+    "label": "Manga (EN)",
+    "language": "en",
+    "version": 1,
+    "minAppVersion": 1,
+    "parserClass": "com.kanata.mod.manga.en.ModEntry",
+    "apkUrl": "https://github.com/AbaturSrc/kanata-extentions/releases/download/mods-dev/source-manga-en__com.kanata.mod.manga.en.ModEntry.apk",
+    "description": "English manga sources: MangaDex, MangaKatana, MangaPill."
+  },
+  {
+    "id": "source-frameworks",
+    "label": "Other Frameworks",
+    "language": "*",
+    "version": 1,
+    "minAppVersion": 1,
+    "parserClass": "com.kanata.mod.frameworks.ModEntry",
+    "apkUrl": "https://github.com/AbaturSrc/kanata-extentions/releases/download/mods-dev/source-frameworks__com.kanata.mod.frameworks.ModEntry.apk",
+    "description": "50+ sites: MangaReader (SushiScan, KomikIndo…), ZeistManga, FmReader, ZManga, MMRCMS, MangaWorld, Liliana, Keyoapp, FoolSlide, Guya."
+  },
+  {
+    "id": "source-heancms",
+    "label": "HeanCms Sites",
+    "language": "*",
+    "version": 1,
+    "minAppVersion": 1,
+    "parserClass": "com.kanata.mod.heancms.ModEntry",
+    "apkUrl": "https://github.com/AbaturSrc/kanata-extentions/releases/download/mods-dev/source-heancms__com.kanata.mod.heancms.ModEntry.apk",
+    "description": "Sites on HeanCms CMS: OmegaScans, TempleScan, PerfScan."
+  },
+  {
+    "id": "source-wpcomics",
+    "label": "WpComics Sites",
+    "language": "*",
+    "version": 1,
+    "minAppVersion": 1,
+    "parserClass": "com.kanata.mod.wpcomics.ModEntry",
+    "apkUrl": "https://github.com/AbaturSrc/kanata-extentions/releases/download/mods-dev/source-wpcomics__com.kanata.mod.wpcomics.ModEntry.apk",
+    "description": "Vietnamese manga sites: NetTruyen variants, DocTruyen3Q, TopTruyen and more."
+  },
+  {
+    "id": "source-madara",
+    "label": "Madara Sites",
+    "language": "*",
+    "version": 1,
+    "minAppVersion": 1,
+    "parserClass": "com.kanata.mod.madara.ModEntry",
+    "apkUrl": "https://github.com/AbaturSrc/kanata-extentions/releases/download/mods-dev/source-madara__com.kanata.mod.madara.ModEntry.apk",
+    "description": "60+ manga sources on Madara CMS: AsuraScans, KunManga, MangaKomi, and more."
+  },
+  {
+    "id": "source-manga-be",
+    "label": "Манга (BE)",
+    "language": "be",
+    "version": 1,
+    "minAppVersion": 1,
+    "parserClass": "com.kanata.mod.manga.be.ModEntry",
+    "apkUrl": "https://github.com/AbaturSrc/kanata-extentions/releases/download/mods-dev/source-manga-be__com.kanata.mod.manga.be.ModEntry.apk",
+    "description": "Беларускія крыніцы манга: Anibel."
+  }
+]
